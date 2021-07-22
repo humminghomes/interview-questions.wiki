@@ -8,3 +8,5 @@ Here are some questions for technical phone screens
 (string-manipulation, recursion)[Medium]
 3. [URL Query Params](https://github.com/humminghomes/interview-questions/wiki/URL-Query-Params) 
 (string-manipulation)[Easy]
+
+## Technical Questions
