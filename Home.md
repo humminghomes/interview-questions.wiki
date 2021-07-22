@@ -19,9 +19,9 @@ Here are some questions for technical phone screens
 6. What's the best way to style a React component?
 
 ### Mobile Focused
-1. fssf
+1.
 
-### Backend
+### Backend Focused
 1. What's your favorite MVC to use and why?
 2. What is the difference between monolithic vs. microservices architecture? Which do you prefer and why?
 3. Can you describe a NoSQL database and how it differs from a relational database?
