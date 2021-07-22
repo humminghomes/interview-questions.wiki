@@ -1,1 +1,1 @@
-Welcome to the interview-questions wiki!
+Here are some questions for technical phone screens
