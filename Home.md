@@ -10,3 +10,9 @@ Here are some questions for technical phone screens
 (string-manipulation)[Easy]
 
 ## Technical Questions
+### Frontend Focused
+1. sdfsdf
+### Mobile Focused
+1. fssf
+### Backend
+1. sdfsdf
