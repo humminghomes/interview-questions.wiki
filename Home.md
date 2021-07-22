@@ -6,5 +6,5 @@ Here are some questions for technical phone screens
 (string-manipulation)[Medium]
 2. [Apple Pie](https://github.com/humminghomes/interview-questions/wiki/Apple-Pie) 
 (string-manipulation, recursion)[Medium]
-3. [URL Query Params]() 
+3. [URL Query Params](https://github.com/humminghomes/interview-questions/wiki/URL-Query-Params) 
 (string-manipulation)[Easy]
